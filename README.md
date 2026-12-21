@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit" />
 </p>
 
-> **Industry-grade autonomous vehicle simulation system** integrating
+> **A student-built autonomous driving simulation project** integrating
 > deep-learning perception, rule-based + RL decision making, classical
 > path planning, PID vehicle control, and a real-time Streamlit dashboard.
 > Built as an AI/Autonomous Systems internship capstone portfolio project.
@@ -37,8 +37,7 @@
 
 ## 🎯 Project Overview
 
-This project implements a **complete, modular autonomous driving pipeline**
-capable of:
+This project implements a **modular autonomous driving pipeline** with code for:
 
 | Capability                | Implementation                         |
 |---------------------------|----------------------------------------|
@@ -378,6 +377,9 @@ streamlit run dashboard/app.py
 ---
 
 ## 📈 Evaluation Metrics
+
+> These are target values for the evaluation script, not measured results.
+> No trained weights or benchmark results are published in this repository yet.
 
 | Metric | Formula | Target |
 |--------|---------|--------|
