@@ -2,7 +2,7 @@
 
 # 🚗 End-to-End Autonomous Driving System
 
-**An industry-grade autonomous vehicle simulation built with Python, PyTorch, YOLOv11, CARLA and Streamlit.**
+**A student-built autonomous driving simulation project built with Python, PyTorch, YOLOv11, CARLA and Streamlit.**
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1+-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org)
@@ -279,6 +279,8 @@ Results saved to `results/evaluation_report.json` and `results/evaluation_metric
 ---
 
 ## 📈 Metrics
+
+> Target values, not measured results.
 
 | Metric | Description | Target |
 |--------|-------------|--------|
